@@ -24,14 +24,12 @@ classifiers = [
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Framework :: Sphinx",
-    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
     "Topic :: Scientific/Engineering :: Information Analysis",
     "Topic :: Scientific/Engineering :: Mathematics",
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Topic :: Software Development :: Version Control :: Git",
     "Typing :: Typed",
-    "Intended Audience :: Science/Research"
 ]
 
 # The spaCy model used by politeness_strategies is not on PyPI, so it cannot be
@@ -39,7 +37,7 @@ classifiers = [
 #     python -m spacy download en_core_web_sm
 
 [tool.setuptools.packages.find]
-where = ["src"]
+where = ["src/discomet"]
 
 [project.optional-dependencies]
 dev = [
