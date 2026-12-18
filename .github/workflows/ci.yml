@@ -4,22 +4,6 @@ on:
   push:
 
 jobs:
-  format:
-    name: Format code with black
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write  # needed to push the formatting commit
-    steps:
-      - uses: actions/checkout@v4
-      - uses: psf/black@24.10.0
-        with:
-          options: "--verbose"
-          src: "."
-      - name: Commit formatting changes
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "style: format code with black"
-
   test:
     name: Unit tests (Python ${{ matrix.python-version }})
     needs: format
